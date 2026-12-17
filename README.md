@@ -3,7 +3,9 @@
 
 Pick a car, choose a circuit and race two laps. Chain controlled slides through corners to build drift XP.
 
-![Midnight Drift gameplay](Gameplay.png)
+<a href="./Gameplay.png?raw=true"><img src="./Gameplay.png" alt="Midnight Drift gameplay" width="720"></a>
+
+[Open full-resolution gameplay screenshot](./Gameplay.png?raw=true)
 
 ## How to play
 
@@ -34,6 +36,6 @@ The C# files above are included for quick review. The ZIP contains the full proj
 
 ## Screenshots
 
-![Midnight Drift menu](Menu.png)
+<a href="./Menu.png?raw=true"><img src="./Menu.png" alt="Midnight Drift menu" width="720"></a>
 
-![Customization options](Customization.png)
+<a href="./Customization.png?raw=true"><img src="./Customization.png" alt="Customization options" width="720"></a>
