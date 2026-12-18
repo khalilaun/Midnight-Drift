@@ -1,6 +1,8 @@
 # Midnight Drift
 **Night racing on three city circuits** · Unity 6 · C# · Khalil Aun
 
+**[Download for Mac](https://github.com/khalilaun/Midnight-Drift/releases/download/v1.0.0/Midnight-Drift-Mac.zip)** · Unzip and open the app. Unity is not required.
+
 Pick a car, choose a circuit and race two laps. Chain controlled slides through corners to build drift XP.
 
 <a href="./Gameplay.png?raw=true"><img src="./Gameplay.png" alt="Midnight Drift gameplay" width="720"></a>
